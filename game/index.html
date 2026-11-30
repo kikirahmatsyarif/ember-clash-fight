@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ember Clash — Two-Player Fighting</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="hud">
+    <span id="hud-p1">🔥 Ember 100</span>
+    <span id="hud-time">⏱ 60</span>
+    <span id="hud-p2">❄ Frost 100</span>
+  </div>
+  <div id="help">P1 Ember: A/D move, W jump, S block, F punch, G kick &nbsp;•&nbsp; P2 Frost: ←/→ move, ↑ jump, ↓ block, K punch, L kick &nbsp;•&nbsp; Best of 3 rounds. Click to start.</div>
+  <div id="overlay"></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
